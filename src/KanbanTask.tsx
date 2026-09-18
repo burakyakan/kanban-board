@@ -27,14 +27,15 @@ function KanbanTask({ id, status, title, updatedAt, createdAt, index }: KanbanTa
 
   return (
     <div ref={ref} className={`${isDragging ? 'opacity-60' : ''}`}>
-      <Card key={id} id={id} className="bg-white flex items-center cursor-grab">
-        <CardHeader className="flex items-center">
-          <Badge className={getBadgeColor(status)}>{status}</Badge>
-          <Button className="bg-gray-400 hover:bg-gray-500 rounded-xl h-5 pl-2 pr-2"><Trash size={16} color="white" /></Button>
+      <Card key={id} id={id} className="bg-white flex flex-col cursor-grab">
+        <CardHeader className="w-full flex flex-row items-center justify-between pb-2">
+          <Badge className={`${getBadgeColor(status)}    `}>{status}</Badge>
           <p>{index + 1}</p>
+          <Button className="bg-gray-400 hover:bg-gray-500 rounded-xl h-5 pl-2 pr-2"><Trash size={14} color="white" /></Button>
+
         </CardHeader>
-        <CardContent className="text-2xl">
-          <p>{title} + {id}</p>
+        <CardContent className="text-2xl text-center">
+          <p>{title}</p>
         </CardContent>
         <CardFooter className="flex flex-col">
           <p>Updated: {updatedAt}</p>

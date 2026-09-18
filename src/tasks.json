@@ -8,65 +8,100 @@
   },
   {
     "id": "2",
-    "title": "Walk the dog",
+    "title": "Review pull requests from staging",
     "status": "To-Do",
-    "createdAt": "14.09.2026 14:00",
-    "updatedAt": "14.09.2026 14:30"
+    "createdAt": "15.09.2026 08:30",
+    "updatedAt": "15.09.2026 08:30"
   },
   {
     "id": "3",
-    "title": "Eat Food",
-    "status": "To-Do",
-    "createdAt": "14.09.2026 14:00",
-    "updatedAt": "14.09.2026 14:30"
+    "title": "Fix navbar mobile responsiveness",
+    "status": "In Progress",
+    "createdAt": "15.09.2026 09:15",
+    "updatedAt": "15.09.2026 11:40"
   },
   {
     "id": "4",
-    "title": "Do Groceries",
+    "title": "Set up PostgreSQL database schema",
     "status": "Done",
-    "createdAt": "14.09.2026 14:00",
-    "updatedAt": "14.09.2026 14:30"
+    "createdAt": "12.09.2026 10:00",
+    "updatedAt": "13.09.2026 16:20"
   },
   {
     "id": "5",
-    "title": "Do Groceries",
-    "status": "Done",
-    "createdAt": "14.09.2026 14:00",
-    "updatedAt": "14.09.2026 14:30"
+    "title": "Design user profile wireframe in Figma",
+    "status": "Backlog",
+    "createdAt": "16.09.2026 13:30",
+    "updatedAt": "16.09.2026 14:10"
   },
   {
     "id": "6",
-    "title": "Do Groceries",
-    "status": "Done",
-    "createdAt": "14.09.2026 14:00",
-    "updatedAt": "14.09.2026 14:30"
+    "title": "Set up Sentry error tracking",
+    "status": "To-Do",
+    "createdAt": "16.09.2026 14:00",
+    "updatedAt": "16.09.2026 14:15"
   },
   {
     "id": "7",
-    "title": "Do Groceries",
-    "status": "Done",
-    "createdAt": "14.09.2026 14:00",
-    "updatedAt": "14.09.2026 14:30"
+    "title": "Implement JWT authentication flow",
+    "status": "In Progress",
+    "createdAt": "16.09.2026 15:45",
+    "updatedAt": "17.09.2026 10:20"
   },
   {
     "id": "8",
-    "title": "Do Groceries",
+    "title": "Update README with installation steps",
     "status": "Done",
-    "createdAt": "14.09.2026 14:00",
-    "updatedAt": "14.09.2026 14:30"
+    "createdAt": "11.09.2026 18:00",
+    "updatedAt": "11.09.2026 18:45"
   },
   {
     "id": "9",
-    "title": "Do Groceries",
-    "status": "Done",
-    "createdAt": "14.09.2026 14:00",
-    "updatedAt": "14.09.2026 14:30"
+    "title": "Refactor drag-and-drop event handlers",
+    "status": "In Progress",
+    "createdAt": "17.09.2026 11:00",
+    "updatedAt": "17.09.2026 14:15"
   },
   {
     "id": "10",
-    "title": "Do Groceries",
+    "title": "Write API documentation for auth endpoints",
+    "status": "To-Do",
+    "createdAt": "17.09.2026 12:30",
+    "updatedAt": "17.09.2026 12:30"
+  },
+  {
+    "id": "11",
+    "title": "Conduct weekly code review meeting",
     "status": "Done",
-    "createdAt": "14.09.2026 14:00",
-    "updatedAt": "14.09.2026 14:30"
+    "createdAt": "13.09.2026 14:00",
+    "updatedAt": "13.09.2026 15:30"
+  },
+  {
+    "id": "12",
+    "title": "Add dark mode toggle with Tailwind",
+    "status": "Backlog",
+    "createdAt": "17.09.2026 09:20",
+    "updatedAt": "17.09.2026 09:20"
+  },
+  {
+    "id": "13",
+    "title": "Optimize image loading performance",
+    "status": "To-Do",
+    "createdAt": "17.09.2026 16:00",
+    "updatedAt": "17.09.2026 16:30"
+  },
+  {
+    "id": "14",
+    "title": "Write unit tests for task filter utility",
+    "status": "In Progress",
+    "createdAt": "18.09.2026 10:15",
+    "updatedAt": "18.09.2026 12:00"
+  },
+  {
+    "id": "15",
+    "title": "Configure ESLint and Prettier rules",
+    "status": "Done",
+    "createdAt": "10.09.2026 11:20",
+    "updatedAt": "10.09.2026 12:05"
   }
 ]
