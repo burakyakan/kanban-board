@@ -3,7 +3,7 @@ import { Badge } from "./components/ui/badge";
 import { Button } from "@base-ui/react/button";
 import { useSortable } from "@dnd-kit/react/sortable";
 
-import {Trash} from 'lucide-react';
+import { Trash } from 'lucide-react';
 
 import type { Task, KanbanColumnProps } from "@/types/kanban.ts";
 
@@ -21,7 +21,7 @@ function KanbanTask({ id, status, title, updatedAt, createdAt, index }: KanbanTa
     if (status === "In Progress") return 'bg-orange-400';
     if (status === "Done") return 'bg-green-500';
 
-      return 'bg-gray-500';
+    return 'bg-gray-500';
 
   }
 
