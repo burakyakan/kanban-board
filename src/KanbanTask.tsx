@@ -37,7 +37,7 @@ function KanbanTask({ id, status, title, updatedAt, createdAt, index }: KanbanTa
         <CardContent className="text-2xl text-center">
           <p>{title}</p>
         </CardContent>
-        <CardFooter className="flex flex-col">
+        <CardFooter className="flex flex-col italic">
           <p>Updated: {updatedAt}</p>
           <p>Created: {createdAt}</p>
         </CardFooter>
