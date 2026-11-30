@@ -1,7 +1,7 @@
 import KanbanAddTaskMenu from "./KanbanAddTaskMenu";
 import KanbanColumn from "./KanbanColumn";
 import { DragDropProvider, type DragOverEvent } from "@dnd-kit/react";
-import initialTasks from "./tasks.json";
+import exampleTasks from "./exampleTasks.json";
 
 import { useEffect, useState } from "react";
 
@@ -27,7 +27,7 @@ function KanbanBoard() {
         console.error("ERROR: Local storage cannot be parsed!");
       }
     }
-    return initialTasks;
+    return exampleTasks;
   });
 
   useEffect(() => {
