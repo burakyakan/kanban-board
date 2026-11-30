@@ -55,8 +55,13 @@ function KanbanBoard() {
       };
 
     setTasks((currentTasks: any) => [newTask, ...currentTasks]);
-
   }
+
+  function handleDeleteTask(taskId: string) {
+  setTasks((currentTasks) =>
+    currentTasks.filter((task) => task.id !== taskId)
+  );
+}
 
   function handleDragOver(event: DragOverEvent) {
     const targetId = String(event.operation.target?.id ?? "");
@@ -93,6 +98,7 @@ function KanbanBoard() {
               columnTitle="Backlog"
               accentColor="#F87171"
               bgColor="#FDF2F2"
+              onDeleteTask={handleDeleteTask}
               tasks={tasks.filter((task: any) => task.status === "Backlog")}
             />
 
@@ -103,6 +109,7 @@ function KanbanBoard() {
               columnTitle="To-Do"
               accentColor="#60A5FA"
               bgColor="#F0F7FF"
+              onDeleteTask={handleDeleteTask}
               tasks={tasks.filter((task: any) => task.status === "To-Do")}
             />
 
@@ -113,6 +120,7 @@ function KanbanBoard() {
               columnTitle="In Progress"
               accentColor="#FB923C"
               bgColor="#FFF7ED"
+              onDeleteTask={handleDeleteTask}
               tasks={tasks.filter((task: any) => task.status === "In Progress")}
             />
 
@@ -123,6 +131,7 @@ function KanbanBoard() {
               columnTitle="Done"
               accentColor="#4ADE80"
               bgColor="#F0FDF4"
+              onDeleteTask={handleDeleteTask}
               tasks={tasks.filter((task: any) => task.status === "Done")}
             />
   

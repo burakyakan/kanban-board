@@ -5,12 +5,11 @@ import { useSortable } from "@dnd-kit/react/sortable";
 
 import { Trash } from 'lucide-react';
 
-import type { Task, KanbanColumnProps } from "@/types/kanban.ts";
+import type { Task, KanbanColumnProps, KanbanAddTaskMenuProps, KanbanTaskProps } from "@/types/kanban.ts";
 
 
-type KanbanTaskProps = Task & { index: number };
 
-function KanbanTask({ id, status, title, updatedAt, createdAt, index }: KanbanTaskProps) {
+function KanbanTask({ id, status, title, updatedAt, createdAt, index, onDeleteTask }: KanbanTaskProps) {
 
   const { ref, isDragging } = useSortable({ id, index, type: "Task", accept: "Task" });
 
@@ -31,7 +30,7 @@ function KanbanTask({ id, status, title, updatedAt, createdAt, index }: KanbanTa
         <CardHeader className="w-full flex flex-row items-center justify-between pb-2">
           <Badge className={`${getBadgeColor(status)}    `}>{status}</Badge>
           <p>{index + 1}</p>
-          <Button className="bg-gray-400 hover:bg-gray-500 rounded-xl h-5 pl-2 pr-2"><Trash size={14} color="white" /></Button>
+          <Button onPointerDown={(e) => e.stopPropagation()} type="button" onClick={() => onDeleteTask(id)} className="bg-gray-400 hover:bg-gray-500 rounded-xl h-5 pl-2 pr-2"><Trash size={14} color="white" /></Button>
 
         </CardHeader>
         <CardContent className="text-2xl text-center">

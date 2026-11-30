@@ -36,6 +36,7 @@ function KanbanColumn(props: KanbanColumnProps) {
               createdAt={createdAt}
               updatedAt={updatedAt}
               index={index}
+              onDeleteTask={props.onDeleteTask}
             />
           ))}
         </div>
