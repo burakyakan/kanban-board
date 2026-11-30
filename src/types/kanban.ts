@@ -14,3 +14,7 @@ export type KanbanColumnProps = {
   bgColor: string;
   tasks: Task[];
 };
+
+export type KanbanAddTaskMenuProps = {
+  onAddTask: (title: string) => void;
+};
