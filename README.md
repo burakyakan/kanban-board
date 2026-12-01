@@ -6,7 +6,7 @@ A clean, responsive Kanban task management board built with React, TypeScript, a
 
 ![Kanban Board Preview](./src/assets/preview.png)
 
-## Features
+## ✨ Features
 
 - **Drag & Drop Workflow:** Reorder tasks within columns or move them seamlessly across `Backlog`, `To-Do`, `In Progress`, and `Done` using `@dnd-kit/react`.
 - **Automatic Timestamps:** Tracks `Created` timestamps upon task creation and automatically updates `Updated` timestamps whenever a task is dropped into a new column or reordered.
@@ -14,7 +14,7 @@ A clean, responsive Kanban task management board built with React, TypeScript, a
 - **Smooth UI Interactions:** Includes non-destructive exit animations on task deletion and visual drag feedback.
 - **Responsive Layout:** Adapts cleanly across desktop and mobile viewports.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - **Framework:** React + TypeScript + Vite
 - **UI Components:** shadcn/ui
@@ -23,7 +23,7 @@ A clean, responsive Kanban task management board built with React, TypeScript, a
 - **Icons:** Lucide React
 - **Deployment:** Vercel
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 src/
@@ -47,7 +47,7 @@ src/
 └── main.tsx                  # React application entry point
 ```
 
-## Getting Started
+## 🚀 Getting Started
 
 1. **Clone the repository**
 
@@ -66,17 +66,17 @@ src/
    npm run dev
    ```
 
-## License
+## 📄 License
 
 [MIT License](./LICENSE), © 2026 Burak Yakan - [yakan.dev](https://yakan.dev)
 
-## Check Out My Other Projects!
+## 🌐 Check Out My Other Projects
 
 - **E-Commerce Storefront** *(React, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/react-ecommerce-app) | [Live Demo](https://biraziburada.yakan.dev/)
 - **Typing Test** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/typing-test) | [Live Demo](https://typingtest.yakan.dev/)
 - **Currency Converter** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/currency-converter-app) | [Live Demo](https://currency.yakan.dev/)
 - **Weather Forecast** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/weather-app) | [Live Demo](https://weather.yakan.dev/)
 
-## Let's Connect
+## 🤝 Let's Connect
 
 **[yakan.dev](https://yakan.dev)** · **[GitHub](https://github.com/burakyakan)** · **[LinkedIn](https://linkedin.com/in/burakyakan)** · **[burak@yakan.dev](mailto:burak@yakan.dev)**
