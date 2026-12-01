@@ -66,26 +66,19 @@ function KanbanBoard() {
     currentTasks.filter((task) => task.id !== taskId)
   );
 }
-  /*
-  function handleDragOver(event: DragOverEvent) {
-    const targetId = String(event.operation.target?.id ?? "");
-    const destinationStatus =
-      columns.find((column) => column.id === targetId)?.status ??
-      tasks.find((task: any) => task.id === targetId)?.status;
 
-    if (!destinationStatus) return;
+function handleClearAllTasks() {
+  if (tasks.length === 0) return;
 
-    setTasks((currentTasks: any) => {
-      const movedTasks = move(currentTasks, event);
+  const confirmed = window.confirm(
+    "Are you sure you want to remove all tasks? This action cannot be undone."
+  );
 
-      return movedTasks.map((task: any) =>
-        task.id === String(event.operation.source?.id ?? "")
-          ? { ...task, status: destinationStatus }
-          : task
-      );
-    });
+  if (confirmed) {
+    setTasks([]);
+    localStorage.setItem("kanban-tasks", JSON.stringify([]));
   }
-  */
+}
 
 function handleDragOver(event: DragOverEvent) {
   const sourceId = String(event.operation.source?.id ?? "");

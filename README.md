@@ -40,6 +40,7 @@ src/
 ├── exampleTasks.json         # Initial seed tasks for first-time visitors
 ├── Footer.tsx                # Minimalist app footer
 ├── Header.tsx                # Minimalist app header
+├── index.css                 # Global styles and Tailwind CSS directives
 ├── KanbanAddTaskMenu.tsx     # Task creation input and submission controls
 ├── KanbanBoard.tsx           # Main board state, DnD provider, and localStorage sync
 ├── KanbanColumn.tsx          # Droppable status columns with task counters
@@ -69,3 +70,13 @@ src/
 ## License
 
 [MIT License](./LICENSE), © 2026 Burak Yakan - [yakan.dev](https://yakan.dev)
+
+## Check Out My Other Projects!
+
+- **E-Commerce Storefront** *(React, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/react-ecommerce-app) | [Live Demo](https://biraziburada.yakan.dev/)
+- **Typing Test** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/typing-test) | [Live Demo](https://typingtest.yakan.dev/)
+- **Currency Converter** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/currency-converter-app) | [Live Demo](https://currency.yakan.dev/)
+- **Weather Forecast** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/weather-app) | [Live Demo](https://weather.yakan.dev/)
+
+## Let's Connect
+**[yakan.dev](https://yakan.dev)** · **[GitHub](https://github.com/burakyakan)** · **[LinkedIn](https://linkedin.com/in/burakyakan)** · **[burak@yakan.dev](mailto:burak@yakan.dev)**
