@@ -28,7 +28,6 @@ A clean, responsive Kanban task management board built with React, TypeScript, a
 ```text
 src/
 ├── assets/
-│   ├── icon.png              # Browser tab icon image
 │   └── preview.png           # A preview image of the app for GitHub
 ├── components/
 │   └── ui/                   # Reusable shadcn/ui primitives (Card, Badge, Input, etc.)
@@ -79,4 +78,5 @@ src/
 - **Weather Forecast** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/weather-app) | [Live Demo](https://weather.yakan.dev/)
 
 ## Let's Connect
+
 **[yakan.dev](https://yakan.dev)** · **[GitHub](https://github.com/burakyakan)** · **[LinkedIn](https://linkedin.com/in/burakyakan)** · **[burak@yakan.dev](mailto:burak@yakan.dev)**
