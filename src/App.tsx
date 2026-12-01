@@ -15,8 +15,8 @@ function App() {
         <KanbanBoard></KanbanBoard>
       </main>
       <Footer />
-    </div>
-  )
-}
+      </div>
+    )
+  }
 
 export default App

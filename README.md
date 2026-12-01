@@ -1,75 +1,71 @@
-# React + TypeScript + Vite
+# Kanban Board
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive Kanban task management board built with React, TypeScript, and Tailwind CSS. Designed for smooth drag-and-drop workflow management with persistent local browser storage.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [kanban.yakan.dev](https://kanban.yakan.dev)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Kanban Board Preview](./src/assets/preview.png)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Drag & Drop Workflow:** Reorder tasks within columns or move them seamlessly across `Backlog`, `To-Do`, `In Progress`, and `Done` using `@dnd-kit/react`.
+- **Automatic Timestamps:** Tracks `Created` timestamps upon task creation and automatically updates `Updated` timestamps whenever a task is dropped into a new column or reordered.
+- **Persistent Storage:** All tasks and board states are automatically synced to `localStorage`, preserving your board across browser sessions without requiring a backend.
+- **Smooth UI Interactions:** Includes non-destructive exit animations on task deletion and visual drag feedback.
+- **Responsive Layout:** Adapts cleanly across desktop and mobile viewports.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Framework:** React + TypeScript + Vite
+- **UI Components:** shadcn/ui
+- **Styling:** Tailwind CSS
+- **Drag & Drop:** `@dnd-kit/react`
+- **Icons:** Lucide React
+- **Deployment:** Vercel
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Project Structure
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```text
+src/
+├── assets/
+│   ├── icon.png              # Browser tab icon image
+│   └── preview.png           # A preview image of the app for GitHub
+├── components/
+│   └── ui/                   # Reusable shadcn/ui primitives (Card, Badge, Input, etc.)
+├── lib/
+│   └── utils.ts              # Tailwind class merging utility (cn)
+├── types/
+│   └── kanban.ts             # TypeScript interfaces for tasks and component props
+├── App.tsx                   # Root layout wrapper
+├── exampleTasks.json         # Initial seed tasks for first-time visitors
+├── Footer.tsx                # Minimalist app footer
+├── Header.tsx                # Minimalist app header
+├── KanbanAddTaskMenu.tsx     # Task creation input and submission controls
+├── KanbanBoard.tsx           # Main board state, DnD provider, and localStorage sync
+├── KanbanColumn.tsx          # Droppable status columns with task counters
+├── KanbanTask.tsx            # Sortable task cards with delete transitions
+└── main.tsx                  # React application entry point
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1. **Clone the repository**
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+   ```bash
+   git clone https://github.com/burakyakan/kanban-board.git
+   cd kanban-board
+   ```
+2. **Install dependencies**
 
-```
+   ```bash
+   npm install
+   ```
+3. **Start the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+## License
+
+[MIT License](./LICENSE), © 2026 Burak Yakan - [yakan.dev](https://yakan.dev)
