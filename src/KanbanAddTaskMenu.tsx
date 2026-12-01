@@ -29,7 +29,7 @@ function KanbanAddTaskMenu({ onAddTask }: KanbanAddTaskMenuProps) {
           data-lpignore="true"
           data-1p-ignore="true"
           data-form-type="other" />
-        <Button type="submit" disabled={!title.trim()} className="shrink-0">Add Task</Button>
+        <Button type="submit" disabled={!title.trim()} className="shrink-0 text-white">Add Task</Button>
       </div>
     </form>
 

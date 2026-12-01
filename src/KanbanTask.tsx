@@ -28,15 +28,15 @@ function KanbanTask({ id, status, title, updatedAt, createdAt, index, onDeleteTa
     <div ref={ref} className={`${isDragging ? 'opacity-60' : ''}`}>
       <Card key={id} id={id} className="bg-white flex flex-col cursor-grab">
         <CardHeader className="grid w-full grid-cols-[1fr_auto_1fr] items-center pb-2">
-          <Badge className={`${getBadgeColor(status)}    `}>{status}</Badge>
-          <p className="text-center">{index + 1}</p>
+          <Badge className={`${getBadgeColor(status)} text-white`}>{status}</Badge>
+          <p className="text-center font-medium">{index + 1}</p>
           <Button onPointerDown={(e) => e.stopPropagation()} type="button" onClick={() => onDeleteTask(id)} className="justify-self-end bg-gray-400 hover:bg-red-600 transition-colors duration-250 rounded-xl h-5 pl-2 pr-2"><Trash size={14} color="white" /></Button>
 
         </CardHeader>
         <CardContent className="text-xl text-center sm:text-2xl">
-          <p>{title}</p>
+          <p className="font-medium">{title}</p>
         </CardContent>
-        <CardFooter className="flex flex-col italic">
+        <CardFooter className="flex flex-col font-light">
           <p>Updated: {updatedAt}</p>
           <p>Created: {createdAt}</p>
         </CardFooter>
