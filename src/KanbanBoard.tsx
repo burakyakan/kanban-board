@@ -34,9 +34,8 @@ function KanbanBoard() {
     localStorage.setItem("kanban-tasks", JSON.stringify(tasks));
   }, [tasks]);
 
-  function handleAddTask(title: string) {
-    const now = new Date();
-    const timestamp = now.toLocaleString("en-GB", {
+  function formatDate(date: Date) {
+    return date.toLocaleString("en-GB", {
       day: "2-digit",
       month: "2-digit",
       year: "numeric",
@@ -44,6 +43,11 @@ function KanbanBoard() {
       minute: "2-digit",
       hour12: false,
     });
+  }
+
+  function handleAddTask(title: string) {
+    const now = new Date();
+    const timestamp = formatDate(now);
 
     const newTask = {
         id: crypto.randomUUID(),
@@ -62,7 +66,7 @@ function KanbanBoard() {
     currentTasks.filter((task) => task.id !== taskId)
   );
 }
-
+  /*
   function handleDragOver(event: DragOverEvent) {
     const targetId = String(event.operation.target?.id ?? "");
     const destinationStatus =
@@ -81,15 +85,49 @@ function KanbanBoard() {
       );
     });
   }
+  */
+
+function handleDragOver(event: DragOverEvent) {
+  const sourceId = String(event.operation.source?.id ?? "");
+  const targetId = String(event.operation.target?.id ?? "");
+
+  const destinationStatus =
+    columns.find((column) => column.id === targetId)?.status ??
+    tasks.find((task: any) => task.id === targetId)?.status;
+
+  if (!destinationStatus) return;
+
+  setTasks((currentTasks: any) => {
+    const prevIndex = currentTasks.findIndex((t: any) => t.id === sourceId);
+    const movedTasks = move(currentTasks, event);
+    const nextIndex = movedTasks.findIndex((t: any) => t.id === sourceId);
+
+    return movedTasks.map((task: any) => {
+      if (task.id === sourceId) {
+        const isStatusChanged = task.status !== destinationStatus;
+        const isOrderChanged = prevIndex !== nextIndex;
+
+        if (isStatusChanged || isOrderChanged) {
+          return {
+            ...task,
+            status: destinationStatus,
+            updatedAt: formatDate(new Date()),
+          };
+        }
+      }
+      return task;
+    });
+  });
+}
 
   return (
     <div>
-      <div className="flex justify-center m-10">
+      <div className="flex justify-center px-5 py-6 sm:px-8 sm:py-10 lg:px-16">
         <KanbanAddTaskMenu onAddTask={handleAddTask} />
       </div>
 
       <DragDropProvider onDragOver={handleDragOver}>
-        <div className="flex gap-5 justify-center">
+        <div className="mx-auto grid w-full max-w-[1920px] grid-cols-1 gap-5 px-5 pb-6 sm:grid-cols-2 sm:px-8 lg:px-16 xl:grid-cols-4">
   
             <KanbanColumn
               key={'backlog'}

@@ -19,10 +19,10 @@ function KanbanAddTaskMenu({onAddTask}: KanbanAddTaskMenuProps) {
 
 
   return (
-    <form onSubmit={handleSubmit}>
-      <div className="flex items-center gap-4">
-        <Input type="text" placeholder="Add a task..." className="max-w-md w-3xl" value={title} aria-label="Task title" onChange={(e) => setTitle(e.target.value)} />
-        <Button type="submit" disabled={!title.trim()}>Add Task</Button>
+    <form onSubmit={handleSubmit} className="w-full sm:w-[36rem]">
+      <div className="flex w-full items-center gap-3">
+        <Input type="text" placeholder="Add a task..." className="min-w-0 flex-1" value={title} aria-label="Task title" onChange={(e) => setTitle(e.target.value)} />
+        <Button type="submit" disabled={!title.trim()} className="shrink-0">Add Task</Button>
       </div>
     </form>
 

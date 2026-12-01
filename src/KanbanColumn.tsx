@@ -18,7 +18,7 @@ function KanbanColumn(props: KanbanColumnProps) {
 
   return (
     <div ref={ref} className="Column">
-      <Card className="p-5 rounded-4xl w-80 min-h-71" style={{ backgroundColor: props.bgColor }}>
+      <Card className="p-5 rounded-4xl w-full min-h-71" style={{ backgroundColor: props.bgColor }}>
         <CardHeader className="flex flex-row justify-center items-center ml-7">
           <CardTitle className="text-center font-bold text-2xl" style={{ color: props.accentColor }}>
             {props.columnTitle}
