@@ -79,4 +79,4 @@ src/
 
 ## 🤝 Let's Connect
 
-**[yakan.dev](https://yakan.dev)** · **[GitHub](https://github.com/burakyakan)** · **[LinkedIn](https://linkedin.com/in/burakyakan)** · **[burak@yakan.dev](mailto:burak@yakan.dev)**
+**[yakan.dev](https://yakan.dev)** • **[GitHub](https://github.com/burakyakan)** • **[LinkedIn](https://linkedin.com/in/burakyakan)** • **[burak@yakan.dev](mailto:burak@yakan.dev)**

@@ -30,7 +30,7 @@ function KanbanTask({ id, status, title, updatedAt, createdAt, index, onDeleteTa
         <CardHeader className="grid w-full grid-cols-[1fr_auto_1fr] items-center pb-2">
           <Badge className={`${getBadgeColor(status)} text-white`}>{status}</Badge>
           <p className="text-center font-medium">{index + 1}</p>
-          <Button onPointerDown={(e) => e.stopPropagation()} type="button" onClick={() => onDeleteTask(id)} className="justify-self-end bg-gray-400 hover:bg-red-600 transition-colors duration-250 rounded-xl h-5 pl-2 pr-2"><Trash size={14} color="white" /></Button>
+          <Button onPointerDown={(e) => e.stopPropagation()} type="button" onClick={() => onDeleteTask(id)} className="justify-self-end bg-neutral-400 hover:bg-red-500 transition-colors duration-250 rounded-xl h-5 pl-2 pr-2"><Trash size={14} color="white" /></Button>
 
         </CardHeader>
         <CardContent className="text-xl text-center sm:text-2xl">
