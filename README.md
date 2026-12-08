@@ -2,7 +2,7 @@
 
 A clean, responsive Kanban task management board built with React, TypeScript, and Tailwind CSS. Designed for smooth drag-and-drop workflow management with persistent local browser storage.
 
-🔗 **Live Demo:** [kanban.yakan.dev](https://kanban.yakan.dev)
+🔗 **Live Site:** [kanban.yakan.dev](https://kanban.yakan.dev)
 
 ![Kanban Board Preview](./src/assets/preview.png)
 
@@ -72,10 +72,11 @@ src/
 
 ## 🌐 Check Out My Other Projects
 
-- **E-Commerce Storefront** *(React, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/react-ecommerce-app) | [Live Demo](https://biraziburada.yakan.dev/)
-- **Typing Test** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/typing-test) | [Live Demo](https://typingtest.yakan.dev/)
-- **Currency Converter** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/currency-converter-app) | [Live Demo](https://currency.yakan.dev/)
-- **Weather Forecast** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/weather-app) | [Live Demo](https://weather.yakan.dev/)
+- **Personal Portfolio** *(Next.js, TypeScript & Tailwind CSS)* · [GitHub](https://github.com/burakyakan/yakan.dev) | [Live Site](https://yakan.dev/)
+- **E-Commerce Storefront** *(React, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/react-ecommerce-app) | [Live Site](https://biraziburada.yakan.dev/)
+- **Typing Test** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/typing-test) | [Live Site](https://typingtest.yakan.dev/)
+- **Currency Converter** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/currency-converter-app) | [Live Site](https://currency.yakan.dev/)
+- **Weather Forecast** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/weather-app) | [Live Site](https://weather.yakan.dev/)
 
 ## 🤝 Let's Connect
 
