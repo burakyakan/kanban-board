@@ -1,8 +1,8 @@
 function Footer() {
   return (
-    <footer className="flex items-center justify-between gap-4 border-t bg-[#f9fafb] px-5 py-4 text-sm text-neutral-700 sm:px-8 lg:px-12">
+    <footer className="flex flex-col items-center gap-2 border-t bg-[#f9fafb] px-5 py-4 text-center text-sm text-neutral-700 sm:flex-row sm:justify-between sm:gap-4 sm:text-left sm:px-8 lg:px-12">
       <p>© {new Date().getFullYear()} Burak Yakan · All your data is stored locally.</p>
-      <nav className="flex items-center gap-2" aria-label="Footer links">
+      <nav className="flex flex-wrap items-center justify-center gap-2" aria-label="Footer links">
         <a
           href="https://github.com/burakyakan/kanban-board"
           target="_blank"
