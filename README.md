@@ -1,4 +1,4 @@
-# Kanban Board
+# 📋 Kanban Board
 
 A clean, responsive Kanban task management board built with React, TypeScript, and Tailwind CSS. Designed for smooth drag-and-drop workflow management with persistent local browser storage.
 
