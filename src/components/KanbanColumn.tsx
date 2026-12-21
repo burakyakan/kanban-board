@@ -1,6 +1,6 @@
 import { useDroppable } from "@dnd-kit/react";
-import { Card, CardTitle, CardHeader, CardContent } from "./components/ui/card";
-import { Badge } from "./components/ui/badge.tsx";
+import { Card, CardTitle, CardHeader, CardContent } from "./ui/card";
+import { Badge } from "./ui/badge.tsx";
 import KanbanTask from "./KanbanTask.tsx";
 
 import type { Task, KanbanColumnProps } from "@/types/kanban.ts";

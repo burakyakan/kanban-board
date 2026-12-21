@@ -28,23 +28,23 @@ A clean, responsive Kanban task management board built with React, TypeScript, a
 ```text
 src/
 ├── assets/
-│   └── preview.png           # A preview image of the app for GitHub
+│   └── preview.png               # A preview image of the app for GitHub
 ├── components/
-│   └── ui/                   # Reusable shadcn/ui primitives (Card, Badge, Input, etc.)
+│   ├── ui/                       # Reusable shadcn/ui primitives (Card, Badge, Input, etc.)
+│   ├── Footer.tsx                # Minimalist app footer
+│   ├── Header.tsx                # Minimalist app header
+│   ├── KanbanAddTaskMenu.tsx     # Task creation input and submission controls
+│   ├── KanbanBoard.tsx           # Main board state, DnD provider, and localStorage sync
+│   ├── KanbanColumn.tsx          # Droppable status columns with task counters
+│   └── KanbanTask.tsx            # Sortable task cards with delete transitions
 ├── lib/
-│   └── utils.ts              # Tailwind class merging utility (cn)
+│   └── utils.ts                  # Tailwind class merging utility (cn)
 ├── types/
-│   └── kanban.ts             # TypeScript interfaces for tasks and component props
-├── App.tsx                   # Root layout wrapper
-├── exampleTasks.json         # Initial seed tasks for first-time visitors
-├── Footer.tsx                # Minimalist app footer
-├── Header.tsx                # Minimalist app header
-├── index.css                 # Global styles and Tailwind CSS directives
-├── KanbanAddTaskMenu.tsx     # Task creation input and submission controls
-├── KanbanBoard.tsx           # Main board state, DnD provider, and localStorage sync
-├── KanbanColumn.tsx          # Droppable status columns with task counters
-├── KanbanTask.tsx            # Sortable task cards with delete transitions
-└── main.tsx                  # React application entry point
+│   └── kanban.ts                 # TypeScript interfaces for tasks and component props
+├── App.tsx                       # Root layout wrapper
+├── exampleTasks.json             # Initial seed tasks for first-time visitors
+├── index.css                     # Global styles and Tailwind CSS directives
+└── main.tsx                      # React application entry point
 ```
 
 ## 🚀 Getting Started

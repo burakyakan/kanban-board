@@ -1,7 +1,7 @@
 import KanbanAddTaskMenu from "./KanbanAddTaskMenu";
 import KanbanColumn from "./KanbanColumn";
 import { DragDropProvider, type DragOverEvent } from "@dnd-kit/react";
-import exampleTasks from "./exampleTasks.json";
+import exampleTasks from "../exampleTasks.json";
 
 import { useEffect, useState } from "react";
 

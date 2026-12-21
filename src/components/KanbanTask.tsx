@@ -1,5 +1,5 @@
-import { Card, CardHeader, CardContent, CardFooter } from "./components/ui/card";
-import { Badge } from "./components/ui/badge";
+import { Card, CardHeader, CardContent, CardFooter } from "./ui/card";
+import { Badge } from "./ui/badge";
 import { Button } from "@base-ui/react/button";
 import { useSortable } from "@dnd-kit/react/sortable";
 
@@ -30,7 +30,7 @@ function KanbanTask({ id, status, title, updatedAt, createdAt, index, onDeleteTa
         <CardHeader className="grid w-full grid-cols-[1fr_auto_1fr] items-center pb-2">
           <Badge className={`${getBadgeColor(status)} text-white`}>{status}</Badge>
           <p className="text-center font-medium">{index + 1}</p>
-          <Button onPointerDown={(e) => e.stopPropagation()} type="button" onClick={() => onDeleteTask(id)} className="justify-self-end bg-neutral-400 hover:bg-red-500 transition-colors duration-250 rounded-xl h-5 pl-2 pr-2"><Trash size={14} color="white" /></Button>
+          <Button aria-label="Delete Task" onPointerDown={(e) => e.stopPropagation()} type="button" onClick={() => onDeleteTask(id)} className="justify-self-end bg-neutral-400 hover:bg-red-500 transition-colors duration-250 rounded-xl h-5 pl-2 pr-2"><Trash size={14} color="white" /></Button>
 
         </CardHeader>
         <CardContent className="text-xl text-center sm:text-2xl">
