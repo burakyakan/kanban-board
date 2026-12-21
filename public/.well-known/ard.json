@@ -5,9 +5,9 @@
   "url": "https://kanban.yakan.dev/",
   "entries": [
     {
-      "identifier": "kanban-board-app",
+      "identifier": "urn:air:yakan.dev:kanban-board:app",
       "displayName": "Kanban Board Web App",
-      "type": "text/html",
+      "type": "application/ai-catalog+json",
       "url": "https://kanban.yakan.dev/",
       "description": "Interactive Kanban board for managing daily tasks and projects directly in the browser.",
       "representativeQueries": [
@@ -17,9 +17,9 @@
       ]
     },
     {
-      "identifier": "llms-txt",
+      "identifier": "urn:air:yakan.dev:llms-txt:docs",
       "displayName": "llms.txt",
-      "type": "text/plain",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://kanban.yakan.dev/llms.txt",
       "description": "Machine-readable summary of the Kanban Board application for AI agents.",
       "representativeQueries": [
