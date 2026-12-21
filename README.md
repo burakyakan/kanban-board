@@ -26,25 +26,47 @@ A clean, responsive Kanban task management board built with React, TypeScript, a
 ## 📁 Project Structure
 
 ```text
-src/
-├── assets/
-│   └── preview.png               # A preview image of the app for GitHub
-├── components/
-│   ├── ui/                       # Reusable shadcn/ui primitives (Card, Badge, Input, etc.)
-│   ├── Footer.tsx                # Minimalist app footer
-│   ├── Header.tsx                # Minimalist app header
-│   ├── KanbanAddTaskMenu.tsx     # Task creation input and submission controls
-│   ├── KanbanBoard.tsx           # Main board state, DnD provider, and localStorage sync
-│   ├── KanbanColumn.tsx          # Droppable status columns with task counters
-│   └── KanbanTask.tsx            # Sortable task cards with delete transitions
-├── lib/
-│   └── utils.ts                  # Tailwind class merging utility (cn)
-├── types/
-│   └── kanban.ts                 # TypeScript interfaces for tasks and component props
-├── App.tsx                       # Root layout wrapper
-├── exampleTasks.json             # Initial seed tasks for first-time visitors
-├── index.css                     # Global styles and Tailwind CSS directives
-└── main.tsx                      # React application entry point
+├── public/
+│   ├── .well-known/
+│   │   └── ard.json              # Agentic Resource Discovery (ARD) manifest
+│   ├── apple-touch-icon.png      # iOS home screen icon
+│   ├── favicon-96x96.png         # PNG favicon
+│   ├── favicon.ico               # Legacy favicon
+│   ├── favicon.svg               # Vector favicon
+│   ├── icon.svg                  # Tab icon
+│   ├── llms.txt                  # Machine-readable summary for AI agents
+│   ├── og-image.png              # Open Graph / social preview image
+│   ├── site.webmanifest          # PWA manifest
+│   ├── web-app-manifest-192x192.png # PWA icon for Android/desktop (192x192)
+│   └── web-app-manifest-512x512.png # PWA splash & install icon (512x512)
+├── src/
+│   ├── assets/
+│   │   └── preview.png           # A preview image of the app for GitHub
+│   ├── components/
+│   │   ├── ui/                   # Reusable shadcn/ui primitives (Card, Badge, Input, etc.)
+│   │   ├── Footer.tsx            # Minimalist app footer
+│   │   ├── Header.tsx            # Minimalist app header
+│   │   ├── KanbanAddTaskMenu.tsx # Task creation input and submission controls
+│   │   ├── KanbanBoard.tsx       # Main board state, DnD provider, and localStorage sync
+│   │   ├── KanbanColumn.tsx      # Droppable status columns with task counters
+│   │   ├── KanbanTask.tsx        # Sortable task cards with delete transitions
+│   │   └── NotFound.tsx          # Custom 404 fallback page
+│   ├── lib/
+│   │   └── utils.ts              # Tailwind class merging utility (cn)
+│   ├── types/
+│   │   └── kanban.ts             # TypeScript interfaces for tasks and component props
+│   ├── App.tsx                   # Root layout wrapper
+│   ├── exampleTasks.json         # Initial seed tasks for first-time visitors
+│   ├── index.css                 # Global styles and Tailwind CSS directives
+│   └── main.tsx                  # React application entry point
+├── .gitignore                    # Git ignored files and folders
+├── index.html                    # SEO meta tags, OpenGraph, and JSON-LD
+├── LICENSE                       # MIT License
+├── package.json                  # Project dependencies and scripts
+├── README.md                     # Project documentation
+├── tsconfig.json                 # TypeScript configuration
+├── vercel.json                   # SPA rewrites and HTTP security headers
+└── vite.config.ts                # Vite build configuration
 ```
 
 ## 🚀 Getting Started
