@@ -5,18 +5,27 @@
   "url": "https://kanban.yakan.dev/",
   "entries": [
     {
-      "id": "kanban-board-app",
-      "name": "Kanban Board Web App",
-      "type": "web",
+      "identifier": "kanban-board-app",
+      "displayName": "Kanban Board Web App",
+      "type": "text/html",
       "url": "https://kanban.yakan.dev/",
-      "description": "Interactive Kanban board for managing daily tasks and projects directly in the browser."
+      "description": "Interactive Kanban board for managing daily tasks and projects directly in the browser.",
+      "representativeQueries": [
+        "kanban board",
+        "task manager",
+        "project board"
+      ]
     },
     {
-      "id": "llms-txt",
-      "name": "llms.txt",
-      "type": "documentation",
+      "identifier": "llms-txt",
+      "displayName": "llms.txt",
+      "type": "text/plain",
       "url": "https://kanban.yakan.dev/llms.txt",
-      "description": "Machine-readable summary of the Kanban Board application for AI agents."
+      "description": "Machine-readable summary of the Kanban Board application for AI agents.",
+      "representativeQueries": [
+        "kanban board documentation",
+        "kanban board llms.txt"
+      ]
     }
   ]
 }
