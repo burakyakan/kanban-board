@@ -1,0 +1,7 @@
+# Kanban Board
+
+> A lightweight, instant Kanban board for managing daily tasks and projects directly in the browser with no sign-up required.
+
+## Links
+- [App](https://kanban.yakan.dev/): Main Kanban Board application.
+- [Portfolio](https://yakan.dev/): Developer portfolio by Burak Yakan.
